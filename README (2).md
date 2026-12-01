@@ -2,7 +2,7 @@
 
 Projeto acadêmico que modela o banco de dados de uma loja de eletrônicos e informática, dividido em três áreas — **Estoque**, **Comercial** e **RH** — com controle de acesso por cargo usando usuários e roles.
 
-## 📂 Estrutura
+## Estrutura
 
 ```
 .
@@ -13,7 +13,7 @@ Projeto acadêmico que modela o banco de dados de uma loja de eletrônicos e inf
 └── README.md
 ```
 
-## 🗄️ Modelo de dados
+## Modelo de dados
 
 ### Estoque (`db_loja_estoque`)
 
@@ -52,7 +52,7 @@ TB_CARGO     1───N TB_FUNCIONARIOS 1───N TB_HISTORICO_SALARIAL
 TB_FUNCIONARIOS 1───1 TB_VENDEDOR (RH)
 ```
 
-## 🔐 Controle de acesso
+## Controle de acesso
 
 O script `setorUSUARIOS.sql` cria 40 usuários e 9 roles, uma por cargo:
 
@@ -67,7 +67,7 @@ O script `setorUSUARIOS.sql` cria 40 usuários e 9 roles, uma por cargo:
 | `r_estoquista`     | Leitura na loja + inserção em pedidos, itens e produtos            |
 | `r_caixa`          | Leitura na loja + inserção em produtos                             |
 
-## ⚙️ Recursos demonstrados
+## Recursos demonstrados
 
 - **Chaves primárias compostas** (`TB_ITEM_PEDIDO`, `TB_CLIENTE_TELEFONE`) e **chaves estrangeiras**
 - **Funções de agregação**: `COUNT`, `SUM`, `AVG`, `MAX`, `MIN` com `GROUP BY` e `HAVING`
@@ -79,7 +79,7 @@ O script `setorUSUARIOS.sql` cria 40 usuários e 9 roles, uma por cargo:
 - **Alterações de estrutura** com `ALTER TABLE … MODIFY`
 - **Folha de pagamento realista**: admissões proporcionais, 13º salário, horas extras, comissões, rescisões e lançamentos *outliers* marcados para análise
 
-## 🚀 Como executar
+## Como executar
 
 Pré-requisito: MySQL 8.0 ou superior (necessário para roles e `EXPLAIN ANALYZE`).
 
@@ -101,10 +101,6 @@ Pré-requisito: MySQL 8.0 ou superior (necessário para roles e `EXPLAIN ANALYZE
    SHOW GRANTS FOR 'r_vendedor'@'%';
    ```
 
-## 👥 Autores
+## Autor
 
 - Arthur Ricardo Santos
-- Igor Kauã do Nascimento Ramos
-- Lucas de Moraes Silva
-- Nycolas Matheus Santiago
-- Thiago Rodrigues da Silva
